@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Banco gerado ao rodar o servidor (recriado com dados de exemplo)
+mesa.db
